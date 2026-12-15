@@ -7,7 +7,7 @@
 
 * :detective: I like to learn about everything but always a bit more about QA.
 
-* :mailbox: Puedes contactarte conmigo aquí: [![Linkedin Badge](https://img.shields.io/badge/-Luis-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/luis-gabriel-viracacha-garcia/)
+* :mailbox: You can contact me here: [![Linkedin Badge](https://img.shields.io/badge/-Luis-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/luis-gabriel-viracacha-garcia/)
 
 * :e-mail: luisv2797@htomail.com
 
